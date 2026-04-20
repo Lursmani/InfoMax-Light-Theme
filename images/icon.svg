@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#EEF4FB"/>
+    </linearGradient>
+    <filter id="shadow" x="24" y="28" width="464" height="464" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="12"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0627451 0 0 0 0 0.176471 0 0 0 0 0.360784 0 0 0 0.18 0"/>
+      <feBlend in2="SourceGraphic" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="48" y="46" width="416" height="416" rx="76" fill="#FFFFFF"/>
+    <rect x="56" y="54" width="400" height="400" rx="68" stroke="#005FB8" stroke-width="16"/>
+  </g>
+  <rect x="88" y="96" width="336" height="56" rx="20" fill="#EAF3FF"/>
+  <circle cx="124" cy="124" r="10" fill="#005FB8"/>
+  <circle cx="156" cy="124" r="10" fill="#68A3DA"/>
+  <circle cx="188" cy="124" r="10" fill="#C8DDF1"/>
+  <rect x="104" y="184" width="36" height="180" rx="18" fill="#E5EEF8"/>
+  <rect x="168" y="188" width="164" height="28" rx="14" fill="#D07916"/>
+  <rect x="344" y="188" width="76" height="28" rx="14" fill="#C05A00"/>
+  <rect x="168" y="238" width="122" height="28" rx="14" fill="#F33434"/>
+  <rect x="304" y="238" width="116" height="28" rx="14" fill="#005F87"/>
+  <rect x="168" y="288" width="104" height="28" rx="14" fill="#256FE4"/>
+  <rect x="286" y="288" width="134" height="28" rx="14" fill="#AE61DB"/>
+  <rect x="168" y="338" width="140" height="28" rx="14" fill="#246228"/>
+  <rect x="320" y="338" width="100" height="28" rx="14" fill="#00800F"/>
+  <rect x="168" y="388" width="252" height="24" rx="12" fill="#171184"/>
+</svg>

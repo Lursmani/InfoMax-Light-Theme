@@ -1,0 +1,48 @@
+{
+  "name": "infomax-light-theme",
+  "displayName": "InfoMax Light Theme",
+  "description": "High-contrast light VS Code theme tuned for fast syntax scanning and clear semantic separation.",
+  "version": "0.1.0",
+  "publisher": "lursmani",
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#005FB8",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "light",
+    "light-modern",
+    "high-contrast",
+    "readability",
+    "semantic-highlighting",
+    "vscode-theme"
+  ],
+  "homepage": "https://github.com/Lursmani/InfoMax-Light-Theme#readme",
+  "bugs": {
+    "url": "https://github.com/Lursmani/InfoMax-Light-Theme/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lursmani/InfoMax-Light-Theme.git"
+  },
+  "markdown": "github",
+  "qna": false,
+  "contributes": {
+    "themes": [
+      {
+        "label": "InfoMax Light",
+        "uiTheme": "vs",
+        "path": "./themes/infomax-light-color-theme.json"
+      }
+    ]
+  }
+}
